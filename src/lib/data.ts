@@ -1,5 +1,5 @@
 import { profile } from "@/content/profile";
-import { projects } from "@/content/projects";
+import { projects, workHighlights } from "@/content/projects";
 import { experience } from "@/content/experience";
 
 export async function getProfile() {
@@ -14,8 +14,8 @@ export async function getProjects() {
   return projects;
 }
 
-export async function getFeaturedProjects() {
-  return projects.filter((project) => project.featured);
+export async function getWorkHighlights() {
+  return workHighlights;
 }
 
 export async function getProjectBySlug(slug: string) {

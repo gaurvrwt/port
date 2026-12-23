@@ -2,22 +2,22 @@
 
 :root {
   color-scheme: light dark;
-  --canvas: #faf9f6;
-  --ink: #242722;
-  --muted: #686c65;
-  --line: #e4e2dc;
-  --surface: #fffefa;
-  --accent: #687665;
+  --canvas: #f1e8dc;
+  --ink: #293b34;
+  --muted: #756d63;
+  --line: #d9cbbb;
+  --surface: #f9f2e6;
+  --accent: #b45e3f;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --canvas: #171916;
-    --ink: #f0f0e9;
-    --muted: #afb2a9;
-    --line: #343831;
-    --surface: #1d201c;
-    --accent: #a2b09d;
+    --canvas: #18231f;
+    --ink: #eee3d1;
+    --muted: #b3a992;
+    --line: #3a4a3f;
+    --surface: #24372c;
+    --accent: #e18a66;
   }
 }
 
@@ -39,5 +39,6 @@ body { background: var(--canvas); color: var(--ink); font-family: var(--font-gei
 .contact-link { display: flex; align-items: center; gap: .9rem; border-bottom: 1px solid var(--line); padding: 1.1rem .1rem; transition: color 150ms ease; }
 .contact-link:hover { color: var(--accent); }
 .prose-copy { color: var(--muted); font-size: 1.05rem; line-height: 1.9; }
+.hero-surface { background-color: color-mix(in srgb, var(--accent) 8%, var(--canvas)); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }

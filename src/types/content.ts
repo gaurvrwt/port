@@ -14,3 +14,8 @@ export type Experience = {
   period: string;
   highlights: string[];
 };
+export type WorkHighlight = {
+  title: string;
+  description: string;
+  technologies: string[];
+};

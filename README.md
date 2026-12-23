@@ -17,4 +17,4 @@ A personal portfolio for my work and journey as a software developer. It introdu
 - Lucide React icons and locally hosted Geist font
 - Next.js metadata, sitemap, and robots routes for search and social sharing
 
-Profile and experience information are stored as typed content in `src/content/`. Project entries are also defined there and feed the project pages and featured work section. The site has no database or contact backend.
+Profile, experience, and work summaries are stored as typed content in `src/content/`. The project experience section describes work areas without linking to private or unavailable project demos. The site has no database or contact backend.
