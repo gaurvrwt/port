@@ -36,6 +36,20 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local AI agent instructions and workspace state
+AGENTS.md
+AGENTS.override.md
+agents.md
+agents.override.md
+CLAUDE.md
+claude.md
+GEMINI.md
+gemini.md
+.agents/
+.claude/
+.codex/
+.gemini/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

@@ -40,6 +40,17 @@ body { background: var(--canvas); color: var(--ink); font-family: var(--font-gei
 .contact-link:hover { color: var(--accent); }
 .prose-copy { color: var(--muted); font-size: 1.05rem; line-height: 1.9; }
 .hero-surface { background-color: color-mix(in srgb, var(--accent) 8%, var(--canvas)); }
-.portrait-tint { background: var(--accent); mix-blend-mode: color; opacity: .48; }
+.portrait-photo {
+  filter: grayscale(.65) sepia(.35) saturate(.8) contrast(.95);
+  object-position: center;
+  transform: scale(1.2);
+  transform-origin: center 30%;
+  transition: filter 250ms ease, transform 350ms ease;
+}
+.portrait-frame:hover .portrait-photo,
+.portrait-frame:active .portrait-photo {
+  filter: none;
+  transform: scale(1.24);
+}
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
