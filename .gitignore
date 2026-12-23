@@ -39,16 +39,25 @@ yarn-error.log*
 # local AI agent instructions and workspace state
 AGENTS.md
 AGENTS.override.md
+AGENTS.*.md
 agents.md
 agents.override.md
+agents.*.md
 CLAUDE.md
+CLAUDE.*.md
 claude.md
+claude.*.md
 GEMINI.md
+GEMINI.*.md
 gemini.md
+gemini.*.md
 .agents/
 .claude/
 .codex/
 .gemini/
+.cursor/
+.opencode/
+.aider*
 
 # typescript
 *.tsbuildinfo
